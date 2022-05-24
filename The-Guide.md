@@ -15,8 +15,8 @@ When `gh.nvim` opens a pull request it add the pull's remote to the local git re
 # Getting started
 
 `gh.nvim` requires two external CLI tools to work. 
-`gh` - https://cli.github.com/
-`git` - https://git-scm.com/docs/gitcli
+- `gh` - https://cli.github.com/
+- `git` - https://git-scm.com/docs/gitcli
 
 Ensure that the `gh` tool is configured to use the correct `git_protocol` for your usage. 
 The `git_protocol` can be either "https" or "ssh".
