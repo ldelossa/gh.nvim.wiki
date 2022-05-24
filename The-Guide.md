@@ -24,3 +24,11 @@ If "ssh" is used ensure that your ssh-agent has the correct public keys added an
 This is important since `gh.nvim` must pull the code locally and will fail if the correct protocols are not being used. 
 
 When `gh.nvim` opens a timer is started. This timer will perform no action until an Issue or a PullRequest is opened (so don't worry if you see this when you don't plan on using `gh.nvim` at the moment).
+
+# Working with pull requests
+
+A pull request can be opened with "GHOpenPR". If no PR number is provided a `vim.ui.select` dialogue is presented. Typically, telescope and fzf.lua will override this providing a fuzzy searcher of the PRs.
+
+
+https://user-images.githubusercontent.com/5642902/170150085-a129168b-3b77-4cd4-9dfd-63657cb4aaa1.mp4
+
