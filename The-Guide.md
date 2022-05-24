@@ -29,6 +29,4 @@ When `gh.nvim` opens a timer is started. This timer will perform no action until
 
 A pull request can be opened with "GHOpenPR". If no PR number is provided a `vim.ui.select` dialogue is presented. Typically, telescope and fzf.lua will override this providing a fuzzy searcher of the PRs.
 
-
-https://user-images.githubusercontent.com/5642902/170150085-a129168b-3b77-4cd4-9dfd-63657cb4aaa1.mp4
-
+[![GHOpenPR]()](https://user-images.githubusercontent.com/5642902/170150085-a129168b-3b77-4cd4-9dfd-63657cb4aaa1.mp4)
