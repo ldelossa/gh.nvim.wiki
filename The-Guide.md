@@ -39,4 +39,42 @@ Therefore, `gh.nvim`'s panel is configured via `litee.nvim`'s configuration, jus
 
 # Working with pull requests
 
-A pull request can be opened with "GHOpenPR". If no PR number is provided a `vim.ui.select` dialogue is presented. Typically, telescope and fzf.lua will override this providing a fuzzy searcher of the PRs.
+## Opening a Pull Request
+
+A pull request can be opened with "GHOpenPR". 
+
+If no PR number is provided a `vim.ui.select` dialogue is presented. 
+
+Typically, telescope and fzf.lua will override this providing a fuzzy searcher of the PRs.
+
+## Browsing Commits
+
+Once a PR is opened the PR panel will toggle itself visible. 
+
+Within this panel there will be a "commits" tree. 
+
+By hitting (default) <CR> on a commit object the "Commits" panel will now open and `gh.nvim`'s diff-view will be presented with the first changed file of that commit. The underlying filesystem is also checked out to this commit so that running the code locally produces the exact functionality of the code at this commit. 
+
+You can access the commit message by pressing (default) "d" on the commit node in the tree. 
+
+## Browsing files changed
+
+If you prefer to browse at a higher level, a "Files Changed" tree exists as well. 
+
+Anytime a file is opened the underlying repo is checked out to the HEAD of the pull request, providing an aggregated diff view of what has changed in the pull request. 
+
+## Working with review comments
+
+The "Conversation" tree holds threads of conversations about areas of the code. 
+
+By hitting (default) <CR> on a thread node the diffview will be toggled open and the thread will be displayed on the opposite side in which the thread refers to. 
+
+From there you can use the opened thread window to perform actions on the conversation. 
+
+You can close the thread window by issuing "GHToggleThread" on the same line as the open thread or on a blank line.
+
+If multiple threads exist on a line you can use "GHNextThread" to cycle through them.
+
+You can create your own thread on any line with a "+" sign in the sign column, using "GHCreateThread" 
+
+You may hit (default) <Ctrl-r> to resolve the thread if you have permissions to do so.
