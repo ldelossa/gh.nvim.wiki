@@ -25,6 +25,16 @@ This is important since `gh.nvim` must pull the code locally and will fail if th
 
 When `gh.nvim` opens a timer is started. This timer will perform no action until an Issue or a PullRequest is opened (so don't worry if you see this when you don't plan on using `gh.nvim` at the moment).
 
+## litee.nvim
+
+`gh.nvim` is implemented with help of [litee.nvim](https://github.com/ldelossa/litee.nvim) and is a Neovim plugin depedency. It must be installed for `gh.nvim` to work. 
+
+`litee.nvim` provides the implementation of a unified "panel" similar to VSCode's and JetBrains panels. These panels allow components to be "registered" into them and can display multiple tools at once. 
+
+This allows `gh.nvim` to work along side other `litee.nvim` plugins such as [litee-calltree.nvim](https://github.com/ldelossa/litee-calltree.nvim) and others. 
+
+Therefore, `gh.nvim`'s panel is configured via `litee.nvim`'s configuration, just like all the other plugins. If you're looking at `gh.nvim` and wondering "how can I make the panel open on the top instead of right" then you'll want to look at `litee.nvim`'s configuration. Maybe a little confusing, but this allows the panel code to be shared between multiple plugins. 
+
 # Working with pull requests
 
 A pull request can be opened with "GHOpenPR". If no PR number is provided a `vim.ui.select` dialogue is presented. Typically, telescope and fzf.lua will override this providing a fuzzy searcher of the PRs.
